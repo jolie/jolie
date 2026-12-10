@@ -131,6 +131,7 @@
 		<exclude name="AvoidLiteralsInIfCondition" />
 		<exclude name="DataflowAnomalyAnalysis" />
 		<exclude name="UseLocaleWithCaseConversions" />
+		<exclude name="MoreThanOneLogger" />
 
 		<!-- Under evaluation -->
 		<exclude name="DoNotThrowExceptionInFinally" />
